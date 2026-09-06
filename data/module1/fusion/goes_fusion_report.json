@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "satellite": "GOES-16",
+  "channel": "C13",
+  "product": "ABI-L2-CMIPF",
+  "era5_shape": [
+    4,
+    5,
+    41,
+    41
+  ],
+  "goes_shape": [
+    4,
+    1,
+    41,
+    41
+  ],
+  "fused_shape": [
+    4,
+    6,
+    41,
+    41
+  ],
+  "latitude_range": [
+    30.0,
+    40.0
+  ],
+  "longitude_range": [
+    -100.0,
+    -90.0
+  ],
+  "overlapping_goes_pixels": 159947,
+  "goes_mean": 270.4062805175781,
+  "goes_std": 7.475613594055176,
+  "channels": [
+    "temperature",
+    "u_wind",
+    "v_wind",
+    "specific_humidity",
+    "geopotential",
+    "GOES_C13"
+  ]
+}

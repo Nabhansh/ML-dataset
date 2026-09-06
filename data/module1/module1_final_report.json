@@ -1,0 +1,21 @@
+{
+  "module": "Module 1",
+  "checks": {
+    "ERA5": true,
+    "Spatial tensor": true,
+    "Temporal windows": true,
+    "Fusion pipeline": true,
+    "GOES adapter": true,
+    "Sentinel-3 SLSTR adapter": true,
+    "MERRA-2 adapter": true,
+    "WeatherBench 2": true,
+    "ClimateLearn": true,
+    "EarthNet2021": true,
+    "SEVIR loader directory": true
+  },
+  "passed": 11,
+  "total": 11,
+  "era5_tensor": "(28, 5, 9, 9)",
+  "temporal_input": "(24, 4, 5, 9, 9)",
+  "temporal_target": "(24, 5, 9, 9)"
+}

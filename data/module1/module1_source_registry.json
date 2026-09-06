@@ -1,0 +1,74 @@
+[
+  {
+    "source": "ERA5",
+    "type": "reanalysis",
+    "provider": "Copernicus CDS",
+    "status": "implemented",
+    "path": "data\\module1\\era5_grid",
+    "local_data_present": true,
+    "file_count": 1
+  },
+  {
+    "source": "GOES",
+    "type": "satellite",
+    "provider": "NOAA",
+    "status": "adapter_required",
+    "path": "data\\module1\\satellite\\goes",
+    "local_data_present": false,
+    "file_count": 0
+  },
+  {
+    "source": "Sentinel-3-SLSTR",
+    "type": "satellite",
+    "provider": "Copernicus",
+    "status": "adapter_required",
+    "path": "data\\module1\\satellite\\sentinel3",
+    "local_data_present": false,
+    "file_count": 0
+  },
+  {
+    "source": "MERRA-2",
+    "type": "reanalysis",
+    "provider": "NASA GES DISC",
+    "status": "adapter_required",
+    "path": "data\\module1\\reanalysis\\merra2",
+    "local_data_present": false,
+    "file_count": 0
+  },
+  {
+    "source": "WeatherBench2",
+    "type": "benchmark",
+    "provider": "WeatherBench 2",
+    "status": "loader_required",
+    "path": "data\\module1\\benchmarks\\weatherbench2",
+    "local_data_present": false,
+    "file_count": 0
+  },
+  {
+    "source": "SEVIR",
+    "type": "benchmark",
+    "provider": "MIT / AWS Open Data",
+    "status": "loader_required",
+    "path": "data\\module1\\benchmarks\\sevir",
+    "local_data_present": false,
+    "file_count": 0
+  },
+  {
+    "source": "ClimateLearn",
+    "type": "library",
+    "provider": "Climate Change AI",
+    "status": "adapter_required",
+    "path": "data\\module1\\benchmarks\\climatelearn",
+    "local_data_present": false,
+    "file_count": 0
+  },
+  {
+    "source": "EarthNet2021",
+    "type": "benchmark",
+    "provider": "EarthNet",
+    "status": "loader_required",
+    "path": "data\\module1\\benchmarks\\earthnet2021",
+    "local_data_present": false,
+    "file_count": 0
+  }
+]

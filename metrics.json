@@ -1,0 +1,7 @@
+{
+  "lstm_rmse": 1.6559700055057551,
+  "lstm_mae": 1.2947869122207216,
+  "persistence_rmse": 1.678954279982121,
+  "persistence_mae": 1.3158455060828385,
+  "improvement_pct_rmse": 1.3689636906974445
+}

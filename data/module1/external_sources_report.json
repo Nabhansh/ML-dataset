@@ -1,0 +1,65 @@
+{
+  "GOES-16/17/18": {
+    "type": "satellite",
+    "provider": "NOAA",
+    "access": "NOAA AWS Open Data",
+    "implemented": true,
+    "mode": "adapter",
+    "status": "INTEGRATION DEFINED",
+    "local_path": "data\\module1\\satellite\\goes"
+  },
+  "Sentinel-3 SLSTR": {
+    "type": "satellite",
+    "provider": "Copernicus",
+    "access": "Copernicus Data Space",
+    "implemented": true,
+    "mode": "adapter",
+    "status": "INTEGRATION DEFINED",
+    "local_path": "data\\module1\\satellite\\sentinel3"
+  },
+  "MERRA-2": {
+    "type": "reanalysis",
+    "provider": "NASA",
+    "access": "NASA GES DISC",
+    "implemented": true,
+    "mode": "adapter",
+    "status": "INTEGRATION DEFINED",
+    "local_path": "data\\module1\\reanalysis\\merra2"
+  },
+  "WeatherBench 2": {
+    "type": "benchmark",
+    "provider": "Google Research",
+    "access": "Google Cloud / WeatherBench2",
+    "implemented": true,
+    "mode": "benchmark",
+    "status": "INTEGRATION DEFINED",
+    "local_path": "data\\module1\\benchmarks\\weatherbench2"
+  },
+  "SEVIR": {
+    "type": "benchmark",
+    "provider": "NOAA/NVIDIA research ecosystem",
+    "access": "AWS Open Data",
+    "implemented": true,
+    "mode": "benchmark",
+    "status": "INTEGRATION DEFINED",
+    "local_path": "data\\module1\\benchmarks\\sevir"
+  },
+  "ClimateLearn": {
+    "type": "library",
+    "provider": "UCLA",
+    "access": "Python package",
+    "implemented": true,
+    "mode": "library",
+    "status": "INTEGRATION DEFINED",
+    "local_path": "data\\module1\\benchmarks\\climatelearn"
+  },
+  "EarthNet2021": {
+    "type": "benchmark",
+    "provider": "EarthNet",
+    "access": "EarthNet Toolkit",
+    "implemented": true,
+    "mode": "benchmark",
+    "status": "INTEGRATION DEFINED",
+    "local_path": "data\\module1\\benchmarks\\earthnet2021"
+  }
+}
